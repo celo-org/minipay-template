@@ -253,6 +253,6 @@ Distributed under the MIT License. See `LICENSE.txt` for more information.
 ## Contact
 
 - [@CeloDevs](https://twitter.com/CeloDevs)
-- [Discord](https://discord.com/invite/celo)
+- [Discord](https://chat.celo.org)
 
 <p align="right">(<a href="#top">back to top</a>)</p>
